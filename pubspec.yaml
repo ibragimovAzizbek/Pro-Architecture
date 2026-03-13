@@ -1,0 +1,48 @@
+name: flutter_template
+description: Professional Flutter template with MVVM, Cubit, go_router, Dio, Repository Pattern, Injectable
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_bloc: ^9.1.1      # pub.dev dan tekshirildi: 9.1.1
+  equatable: ^2.0.5         # pub.dev dan tekshirildi: 2.0.5
+
+  # Navigation
+  go_router: ^14.6.3        # pub.dev dan tekshirildi (17.x Flutter 3.29+ talab qiladi)
+
+  # Network
+  dio: ^5.7.0               # pub.dev dan tekshirildi: 5.7.0
+  either_dart: ^1.0.0
+
+  # DI
+  get_it: ^7.7.0            # pub.dev dan tekshirildi: 7.7.0
+  injectable: ^2.5.0        # pub.dev dan tekshirildi: 2.5.0
+
+  # Local Storage
+  shared_preferences: ^2.3.4 # pub.dev dan tekshirildi: 2.3.4
+
+  # UI
+  flutter_screenutil: ^5.9.3
+
+  # Code Generation (annotation only)
+  json_annotation: ^4.9.0   # pub.dev dan tekshirildi: 4.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Code Generation
+  build_runner: ^2.4.13     # pub.dev dan tekshirildi
+  injectable_generator: ^2.7.0
+  json_serializable: ^6.9.0  # pub.dev dan tekshirildi: 6.9.0
+
+flutter:
+  uses-material-design: true
